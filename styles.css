@@ -151,6 +151,10 @@ img {
   list-style: none;
 }
 
+.links-gap {
+  margin-top: 12px;
+}
+
 .lk {
   display: flex;
   align-items: center;
@@ -202,11 +206,13 @@ img {
 .lk-title {
   font-size: 1.125rem;
   font-weight: 800;
+  overflow-wrap: break-word;
 }
 
 .lk-sub {
   color: var(--color-text-secondary);
   font-size: 1rem;
+  overflow-wrap: break-word;
 }
 
 .lk:hover .lk-sub {
