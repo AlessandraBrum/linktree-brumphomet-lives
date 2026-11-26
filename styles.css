@@ -7,6 +7,11 @@
   --color-accent: #FF2B78;
   --color-pink-light: #FF7AA8;
   --color-link: #FF94BB;
+  --color-grimorio-bg: #2A1527;
+  --color-grimorio-border: #8A5C7C;
+  --color-grimorio-text: #CDB8C4;
+  --color-grimorio-gold: #E8B47E;
+  --color-grimorio-ink: #0E0710;
   --color-text: #F5F4F5;
   --color-text-secondary: #B8B3B8;
   --font-family: "Manrope", system-ui, sans-serif;
@@ -196,6 +201,15 @@ img {
   color: var(--color-text);
 }
 
+.lk-ico-logo {
+  overflow: hidden;
+}
+
+.lk-ico-logo img {
+  width: 100%;
+  height: 100%;
+}
+
 .lk-text {
   flex: 1;
   display: flex;
@@ -240,6 +254,31 @@ img {
 
 .lk-feat:hover {
   background: var(--color-surface);
+}
+
+.lk-grimorio {
+  border-color: var(--color-grimorio-border);
+  background: var(--color-grimorio-bg);
+}
+
+.lk-grimorio .lk-sub {
+  color: var(--color-grimorio-text);
+}
+
+.lk-grimorio .lk-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.lk-tag {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--color-grimorio-gold);
+  color: var(--color-grimorio-ink);
+  font-size: 0.8125rem;
+  font-weight: 800;
 }
 
 .footer {
