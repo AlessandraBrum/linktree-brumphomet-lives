@@ -7,11 +7,13 @@
   --color-accent: #FF2B78;
   --color-pink-light: #FF7AA8;
   --color-link: #FF94BB;
-  --color-grimorio-bg: #2A1527;
-  --color-grimorio-border: #8A5C7C;
-  --color-grimorio-text: #CDB8C4;
-  --color-grimorio-gold: #E8B47E;
-  --color-grimorio-ink: #0E0710;
+  --color-gold: #E8B47E;
+  --color-gold-bg: #2B2114;
+  --color-gold-text: #E6D5B8;
+  --color-gold-ink: #0E0710;
+  --color-plum-bg: #2A1527;
+  --color-plum-border: #8A5C7C;
+  --color-plum-text: #CDB8C4;
   --color-text: #F5F4F5;
   --color-text-secondary: #B8B3B8;
   --font-family: "Manrope", system-ui, sans-serif;
@@ -156,8 +158,31 @@ img {
   list-style: none;
 }
 
-.links-gap {
-  margin-top: 12px;
+.links-divider {
+  position: relative;
+  margin-top: 30px;
+  padding-top: 44px;
+}
+
+.links-divider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-accent) 30%, transparent 40%, transparent 60%, var(--color-accent) 70%, transparent);
+}
+
+.links-divider::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 52px;
+  height: 24px;
+  transform: translateX(-50%);
+  background: url("assets/icons/morcego-contorno.svg") center / contain no-repeat;
 }
 
 .lk {
@@ -203,6 +228,7 @@ img {
 
 .lk-ico-logo {
   overflow: hidden;
+  background: var(--color-bg);
 }
 
 .lk-ico-logo img {
@@ -256,16 +282,25 @@ img {
   background: var(--color-surface);
 }
 
-.lk-grimorio {
-  border-color: var(--color-grimorio-border);
-  background: var(--color-grimorio-bg);
+.lk-gold {
+  border-color: var(--color-gold);
+  background: var(--color-gold-bg);
 }
 
-.lk-grimorio .lk-sub {
-  color: var(--color-grimorio-text);
+.lk-gold .lk-sub {
+  color: var(--color-gold-text);
 }
 
-.lk-grimorio .lk-title {
+.lk-plum {
+  border-color: var(--color-plum-border);
+  background: var(--color-plum-bg);
+}
+
+.lk-plum .lk-sub {
+  color: var(--color-plum-text);
+}
+
+.lk-plum .lk-title {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -275,8 +310,8 @@ img {
 .lk-tag {
   padding: 2px 10px;
   border-radius: 999px;
-  background: var(--color-grimorio-gold);
-  color: var(--color-grimorio-ink);
+  background: var(--color-gold);
+  color: var(--color-gold-ink);
   font-size: 0.8125rem;
   font-weight: 800;
 }
