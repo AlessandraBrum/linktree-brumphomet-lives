@@ -451,3 +451,89 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+.recs {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: -10px;
+  padding-top: 44px;
+}
+
+.recs::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-accent) 30%, transparent 40%, transparent 60%, var(--color-accent) 70%, transparent);
+}
+
+.recs::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 52px;
+  height: 24px;
+  transform: translateX(-50%);
+  background: url("assets/icons/morcego-contorno.svg") center / contain no-repeat;
+}
+
+.recs-title {
+  margin: 0;
+  color: var(--color-pink-light);
+  font-size: 1.0625rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.recs-note {
+  margin: -16px 0 0;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.recs-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recs-cat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+.recs-cat-ico {
+  display: flex;
+  color: var(--color-pink-light);
+}
+
+.recs-group ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lk-rec {
+  min-height: 64px;
+  padding: 12px 18px;
+}
+
+.recs-aff {
+  font-size: 0.875rem;
+}
