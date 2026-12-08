@@ -534,6 +534,10 @@ img {
   padding: 12px 18px;
 }
 
+.links-title {
+  margin-bottom: 14px;
+}
+
 .recs-aff {
   font-size: 0.875rem;
 }
