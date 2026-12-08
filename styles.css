@@ -11,9 +11,12 @@
   --color-gold-bg: #2B2114;
   --color-gold-text: #E6D5B8;
   --color-gold-ink: #0E0710;
-  --color-plum-bg: #2A1527;
-  --color-plum-border: #8A5C7C;
-  --color-plum-text: #CDB8C4;
+  --color-parceiro-bg: #3D393F;
+  --color-parceiro-border: #8F8992;
+  --color-parceiro-sub: #E3DFE3;
+  --color-plum-bg: #4B3566;
+  --color-plum-border: #A88BCB;
+  --color-plum-text: #E2D6F0;
   --color-text: #F5F4F5;
   --color-text-secondary: #B8B3B8;
   --font-family: "Manrope", system-ui, sans-serif;
@@ -282,14 +285,25 @@ img {
   background: var(--color-surface);
 }
 
-.lk-gold {
-  border-color: var(--color-gold);
-  background: var(--color-gold-bg);
+/* INÍCIO: CARDS DE PARCEIROS */
+.lk-parceiro {
+  border: 2px solid var(--color-parceiro-border);
+  background: var(--color-parceiro-bg);
 }
 
-.lk-gold .lk-sub {
-  color: var(--color-gold-text);
+.lk-parceiro .lk-sub {
+  color: var(--color-parceiro-sub);
 }
+
+.lk-parceiro .lk-ico {
+  border-color: var(--color-parceiro-border);
+}
+
+.lk-parceiro:hover {
+  border-color: var(--color-accent);
+  background: var(--color-wine);
+}
+/* FIM: CARDS DE PARCEIROS */
 
 .lk-plum {
   border-color: var(--color-plum-border);
