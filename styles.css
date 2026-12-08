@@ -541,3 +541,26 @@ img {
 .recs-aff {
   font-size: 0.875rem;
 }
+
+html {
+  scrollbar-color: var(--color-pink-light) #342A34;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #342A34;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid #342A34;
+  border-radius: 999px;
+  background: var(--color-pink-light);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text);
+}
