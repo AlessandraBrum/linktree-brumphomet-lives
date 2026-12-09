@@ -295,6 +295,20 @@ img {
   color: var(--color-parceiro-sub);
 }
 
+.lk-parceiro .lk-cupom-desc {
+  font-size: 0.875rem;
+}
+
+.lk-parceiro .lk-cupom {
+  margin-top: 0.25rem;
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.lk-parceiro .lk-cupom-mini {
+  font-size: 0.8125rem;
+}
+
 .lk-parceiro .lk-ico {
   border-color: var(--color-parceiro-border);
 }
