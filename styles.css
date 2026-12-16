@@ -152,6 +152,57 @@ img {
   font-size: 1.125rem;
 }
 
+.handle {
+  color: var(--color-link);
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.handle:hover {
+  color: var(--color-text);
+}
+
+.handle:focus-visible,
+.social-link:focus-visible {
+  outline: 3px solid var(--color-pink-light);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: -4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-icon);
+  background: var(--color-wine);
+  color: #FFFFFF;
+  transition: background-color var(--duration-fast) ease, border-color var(--duration-fast) ease;
+}
+
+.social-link:hover {
+  background: var(--color-surface);
+}
+
+.social-link-logo img {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+}
+
 .links ul {
   display: flex;
   flex-direction: column;
@@ -564,6 +615,26 @@ img {
 
 .links-title {
   margin-bottom: 14px;
+}
+
+.lk-decks {
+  min-height: 104px;
+  padding: 22px 22px;
+  gap: 18px;
+  box-shadow: 0 0 0 4px rgba(255, 43, 120, 0.18);
+}
+
+.lk-decks .lk-ico {
+  width: 58px;
+  height: 58px;
+}
+
+.lk-decks .lk-title {
+  font-size: 1.5rem;
+}
+
+.recs-subtitle {
+  margin-top: 10px;
 }
 
 .recs-aff {
