@@ -617,22 +617,6 @@ img {
   margin-bottom: 14px;
 }
 
-.lk-decks {
-  min-height: 104px;
-  padding: 22px 22px;
-  gap: 18px;
-  box-shadow: 0 0 0 4px rgba(255, 43, 120, 0.18);
-}
-
-.lk-decks .lk-ico {
-  width: 58px;
-  height: 58px;
-}
-
-.lk-decks .lk-title {
-  font-size: 1.5rem;
-}
-
 .recs-subtitle {
   margin-top: 10px;
 }
