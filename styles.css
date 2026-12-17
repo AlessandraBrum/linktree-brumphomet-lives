@@ -397,6 +397,7 @@ img {
 
 .footer {
   text-align: center;
+  padding-bottom: 96px;
 }
 
 .footer p {
@@ -646,4 +647,61 @@ html {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-text);
+}
+
+.logo:focus {
+  outline: none;
+}
+
+.to-top {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 0;
+  border-radius: 50%;
+  background: #C4145F;
+  color: #fff;
+  box-shadow: 0 0 0 3px var(--color-bg), 0 0 24px rgba(212, 20, 90, .22);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.to-top.is-visible.is-dodging {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.to-top:hover {
+  background: #A3104F;
+  box-shadow: 0 0 0 3px var(--color-bg), 0 0 32px rgba(212, 20, 90, .55), 0 0 8px rgba(255, 133, 177, .35);
+}
+
+.to-top:focus-visible {
+  outline: 3px solid var(--color-pink-light);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.no-motion) .to-top {
+    transition: opacity 300ms, visibility 300ms, background 180ms, box-shadow 180ms;
+  }
+}
+
+@media (min-width: 1024px) {
+  .to-top {
+    width: 56px;
+    height: 56px;
+  }
 }

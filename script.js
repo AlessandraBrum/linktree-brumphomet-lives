@@ -51,4 +51,51 @@
     button.hidden = false;
     render();
   });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const toTop = document.querySelector(".to-top");
+    const firstSection = document.querySelector("#links");
+    const heading = document.querySelector("#topo");
+    if (!toTop || !firstSection || !heading) return;
+
+    const systemReduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let ticking = false;
+
+    function update() {
+      ticking = false;
+      const reachedEnd = firstSection.getBoundingClientRect().bottom <= window.innerHeight;
+      const nearTop = window.scrollY < 120;
+      toTop.classList.toggle("is-visible", reachedEnd && !nearTop);
+    }
+
+    const targets = Array.from(document.querySelectorAll("a, button:not(.to-top)"));
+
+    function dodge() {
+      const base = toTop.getBoundingClientRect();
+      const covers = targets.some(function (target) {
+        const r = target.getBoundingClientRect();
+        return r.width && r.left < base.right + 8 && r.right > base.left - 8 && r.top < base.bottom + 8 && r.bottom > base.top - 8;
+      });
+      toTop.classList.toggle("is-dodging", covers);
+    }
+
+    window.addEventListener("scroll", dodge, { passive: true });
+    window.addEventListener("resize", dodge);
+
+    window.addEventListener("scroll", function () {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    }, { passive: true });
+
+    toTop.addEventListener("click", function () {
+      const smooth = !systemReduce.matches && !root.classList.contains("no-motion");
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+      heading.focus({ preventScroll: true });
+    });
+
+    update();
+    dodge();
+  });
 })();
